@@ -3,7 +3,7 @@
 import { useEffect } from "react";
 
 export default function Tawk() {
-  useEffect((() => {
+  useEffect(() => {
     if (document.getElementById("tawk-script")) return;
 
     const s1 = document.createElement("script");
